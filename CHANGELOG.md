@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.1.1](https://github.com/unabandoned/grunt-contrib-connect/compare/grunt-contrib-connect-v5.1.0...grunt-contrib-connect-v5.1.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** use @unabandoned/serve-static ([#21](https://github.com/unabandoned/grunt-contrib-connect/issues/21)) ([d87ad60](https://github.com/unabandoned/grunt-contrib-connect/commit/d87ad601f5a88e95173ff0af1cdba6b7c628cbfd))
+
 ## [5.1.0](https://github.com/unabandoned/grunt-contrib-connect/compare/grunt-contrib-connect-v5.0.1...grunt-contrib-connect-v5.1.0) (2026-10-08)
 
 
