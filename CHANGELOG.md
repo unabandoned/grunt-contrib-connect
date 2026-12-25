@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.1.2](https://github.com/unabandoned/grunt-contrib-connect/compare/grunt-contrib-connect-v5.1.1...grunt-contrib-connect-v5.1.2) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* stop shipping unused certificate files ([#25](https://github.com/unabandoned/grunt-contrib-connect/issues/25)) ([64cd39b](https://github.com/unabandoned/grunt-contrib-connect/commit/64cd39becbe47098af59cbf27e1d6a0afef8a8f2))
+
 ## [5.1.1](https://github.com/unabandoned/grunt-contrib-connect/compare/grunt-contrib-connect-v5.1.0...grunt-contrib-connect-v5.1.1) (2026-12-25)
 
 
