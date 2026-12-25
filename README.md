@@ -11,7 +11,7 @@ unchanged. Differences from upstream 5.0.1:
   injector live in `tasks/lib/`, and `protocol: 'http2'` uses Node's built-in `node:http2`
   (still accepting HTTPS/1.1 clients). The `connect` argument handed to `middleware` and
   `onCreateServer` callbacks is the in-tree, connect-compatible app factory.
-- `serve-static` is on 2.x and `open` on 11.x (loaded only when the `open` option is used).
+- `serve-static` is the maintained fork `@unabandoned/serve-static` 3.x, and `open` is on 11.x (loaded only when the `open` option is used).
 - With `port: 0` or `port: '?'`, the actual bound port is written back to the config and
   passed to the `connect.<target>.listening` event, instead of `0`.
 - Requires Node.js 22.12 or later.

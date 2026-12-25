@@ -9,7 +9,7 @@
 'use strict';
 var path = require('path');
 
-var serveStatic = require('serve-static');
+var serveStatic = require('@unabandoned/serve-static');
 var certs = path.join(__dirname, 'tasks', 'certs');
 
 module.exports = function(grunt) {

@@ -27,7 +27,7 @@
     "morgan": "^1.12.1",
     "open": "^11.0.4",
     "serve-index": "^1.9.2",
-    "serve-static": "^2.2.1"
+    "@unabandoned/serve-static": "^3.0.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
